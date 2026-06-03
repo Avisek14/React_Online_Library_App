@@ -1,0 +1,114 @@
+/* Browse Books page styles */
+.browse {
+  padding: 30px 40px;
+}
+
+.browse h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+/* Search bar */
+.search-bar {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: 2px solid #1a1a2e;
+  border-radius: 25px;
+  outline: none;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.search-bar:focus {
+  border-color: #e94560;
+}
+
+/* Category filter links */
+.category-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.category-filters a {
+  background-color: #1a1a2e;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.category-filters a:hover,
+.category-filters a.active-cat {
+  background-color: #e94560;
+}
+
+/* No books message */
+.no-books {
+  font-size: 1.2rem;
+  color: #666;
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* Books grid - reuse same styles as Home */
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+}
+
+.book-card .author {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.book-card .category {
+  color: #e94560;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+
+.book-card .rating {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.details-btn {
+  display: inline-block;
+  background-color: #1a1a2e;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.details-btn:hover {
+  background-color: #e94560;
+}
