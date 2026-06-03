@@ -1,0 +1,78 @@
+/* Book Details page styles */
+.book-details {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.details-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.detail-category {
+  background-color: #e94560;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.details-card h1 {
+  font-size: 2rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.detail-author {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.detail-rating {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.detail-description {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* Back button */
+.back-btn {
+  display: inline-block;
+  background-color: #1a1a2e;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #e94560;
+}
+
+/* Book not found styles */
+.not-found {
+  text-align: center;
+  padding: 60px;
+}
+
+.not-found h2 {
+  font-size: 1.8rem;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
